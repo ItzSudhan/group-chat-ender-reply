@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Nobody panic, but Mum just thumbs-upped the worst message in this chat "
-    "and went offline."
+    "Nobody panic, but Mum just thumbs-upped the worst message in here "
+    "and logged off."
 )
 
 
