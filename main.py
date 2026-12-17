@@ -3,8 +3,7 @@
 import os
 
 ENTRY = (
-    "Nobody panic, but Mum just thumbs-upped the worst message in here "
-    "and logged off."
+    "Nobody panic, but Mum's just renamed the group 'Family (for now)'."
 )
 
 
