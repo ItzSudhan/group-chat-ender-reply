@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/ItzSudhan/group-chat-ender-reply/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/ItzSudhan/group-chat-ender-reply/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
 
-An entry for "The One Reply That Ends Any Group-Chat Argument": `main.py` writes one deadpan line to `entry.txt` that ends the family chat with the scariest thing a parent can do: react, say nothing, and leave.
+An entry for "The One Reply That Ends Any Group-Chat Argument": `main.py` writes one deadpan line to `entry.txt` that ends the family feud with the scariest thing a parent can do to a group chat: rename it.
 
 ## Run it
 
