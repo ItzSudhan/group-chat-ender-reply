@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Ruling: you're both right, this is closed, and whoever sends the next "
-    "message is hosting Christmas."
+    "Group admin ruling: you're both right, this is closed, and whoever sends "
+    "the next message hosts Christmas. Uncle Gary has already said yes."
 )
 
 
