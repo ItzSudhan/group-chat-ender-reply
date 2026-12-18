@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Mum's just renamed the group 'Family (for now)'."
+    "Gentle reminder that Father Michael is still in this group from the christening."
 )
 
 
